@@ -1,0 +1,9 @@
+name: Fixture checks
+on: [push, pull_request]
+permissions: {}
+jobs:
+  fixture:
+    name: Synthetic README check
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Synthetic test fixture only'
