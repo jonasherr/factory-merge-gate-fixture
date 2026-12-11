@@ -1,2 +1,5 @@
 # factory-merge-gate-fixture
-Disposable synthetic branch-protection fixture.
+
+Synthetic protected auto-merge test fixture.
+
+Second synthetic commit invalidates the first review.
